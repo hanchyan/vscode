@@ -201,7 +201,7 @@ export class GettingStartedPage extends EditorPane {
 			{
 				role: 'document',
 				tabindex: 0,
-				'aria-label': localize('welcomeAriaLabel', "Overview of how to get up to speed with your editor.")
+				'aria-label': localize('welcomeAriaLabel', "Overview of how to get up to speed with your editor (dev version).")
 			});
 		this.stepMediaComponent = $('.getting-started-media');
 		this.stepMediaComponent.id = generateUuid();
